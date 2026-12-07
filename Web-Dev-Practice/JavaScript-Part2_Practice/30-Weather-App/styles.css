@@ -1,0 +1,148 @@
+html {
+  box-sizing: border-box;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  background-color: rgb(32, 119, 32);
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Weather Display Card */
+#screen {
+  width: 90%;
+  max-width: 650px;
+  min-height: 350px;
+  background-color: #f0f0f0;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#location {
+  text-align: center;
+  font-size: 32px;
+  margin: 0 0 15px 0;
+}
+
+#line {
+  border: none;
+  border-top: 1px solid #aaa;
+  margin: 15px 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  place-items: center;
+  padding: 10px 20px;
+}
+
+.temp-row {
+  font-size: 28px;
+}
+
+.temp-row p,
+.row p {
+  margin: 6px 0;
+}
+
+.weather-condition {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#weather-icon {
+  width: 45px;
+  height: 45px;
+}
+
+#wind-and-gust {
+  text-align: center;
+}
+
+/* Compass */
+.compass {
+  width: 80px;
+  height: 80px;
+  border: 2px solid black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrow {
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+/* Bottom Controls Box */
+.information-buttons {
+  width: 90%;
+  max-width: 650px;
+  border: 2px solid black;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 10px;
+  gap: 10px;
+  background-color: rgb(126, 176, 126);
+}
+
+.weather-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dropdown {
+  width: 150px;
+  height: 50px;
+  border-radius: 5px;
+  font-size: 16px;
+  padding: 0 8px;
+}
+
+.dropdown option {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: large;
+}
+
+#get-weather-btn {
+  width: 120px;
+  height: 50px;
+  font-size: large;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#get-weather-btn:hover {
+  background-color: #c5c4c4;
+}
